@@ -133,7 +133,7 @@ app.onclick=e=>{
  else if('prev'in d&&i&&lives){i--;ask()}
 };
 onkeydown=e=>{
- if(!mode||!$('ans'))return;
+ if(!mode||!app.querySelector('.opt'))return;
  const b=app.querySelectorAll('.opt')[e.key-1];
  if(b)check(+b.dataset.k);
 };
